@@ -129,3 +129,80 @@ footer {
         padding: 5px;
     }
 }
+/* Apply border-box to all elements */
+* {
+    box-sizing: border-box;
+}
+
+/* Navigation bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/* Hero section */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 50px 20px;
+}
+
+.hero-content,
+.hero-image {
+    flex: 1;
+}
+
+.hero-content h2 {
+    font-size: 36px;
+    color: var(--primary-color);
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Illustration */
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.illustration {
+    background-color: #DDF5F1;
+    padding: 50px 25px;
+    border-radius: 15px;
+    text-align: center;
+    width: 100%;
+}
+
+.illustration span {
+    font-size: 75px;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
