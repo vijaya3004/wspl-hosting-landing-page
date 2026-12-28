@@ -8,12 +8,16 @@
     --white-color: #FFFFFF;
 }
 
-/* 2. Apply border-box to all elements */
+/* 2. Global styles */
 * {
     box-sizing: border-box;
 }
 
-/* 3. Body font and background */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
 body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: var(--neutral-color);
@@ -23,7 +27,7 @@ body {
     line-height: 1.6;
 }
 
-/* 4. Header */
+/* 3. Header */
 header {
     background-color: var(--primary-color);
     color: var(--white-color);
@@ -37,26 +41,29 @@ header h1 {
     margin-top: 0;
 }
 
-/* 5. Sticky Navigation */
+/* 4. Sticky Navigation */
 .navbar {
     position: sticky;
     top: 0;
     z-index: 1000;
     background-color: var(--primary-color);
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
     padding: 15px 25px;
+    gap: 10px;
 }
 
 .navbar nav {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 25px;
+    justify-content: center;
+    gap: 15px;
     margin-top: 0;
 }
 
-/* Navigation links */
 nav a {
     color: var(--white-color);
     text-decoration: none;
@@ -69,14 +76,14 @@ nav a:hover {
     text-decoration: underline;
 }
 
-/* 6. Main content */
+/* 5. Main content */
 main {
     max-width: 1100px;
     margin: 30px auto;
     padding: 20px;
 }
 
-/* 7. Section headings */
+/* 6. Section headings */
 section h2 {
     font-family: Georgia, "Times New Roman", serif;
     color: var(--primary-color);
@@ -85,29 +92,29 @@ section h2 {
     padding-bottom: 8px;
 }
 
-/* 8. Pricing Section */
+/* 7. Pricing section */
 #pricing {
     padding: 30px 0;
 }
 
-#pricing > h2 {
+#pricing > h2,
+#pricing > p {
     text-align: center;
 }
 
 #pricing > p {
-    text-align: center;
     margin-bottom: 35px;
 }
 
-/* 9. Three-column CSS Grid */
+/* Mobile-first: one column on phones */
 .pricing {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1fr;
     gap: 25px;
     align-items: stretch;
 }
 
-/* 10. Individual Pricing Cards */
+/* 8. Individual pricing cards */
 .pricing-card {
     position: relative;
     background-color: var(--white-color);
@@ -118,13 +125,14 @@ section h2 {
     text-align: center;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
     transition: transform 0.3s ease;
+    min-width: 0;
 }
 
 .pricing-card:hover {
     transform: translateY(-5px);
 }
 
-/* 11. Pricing headings */
+/* 9. Pricing headings */
 #pricing h3 {
     color: var(--primary-color);
     font-family: Georgia, "Times New Roman", serif;
@@ -146,7 +154,7 @@ section h2 {
     color: var(--text-color);
 }
 
-/* 12. Pricing features */
+/* 10. Pricing features */
 .pricing-card ul {
     list-style: none;
     padding: 0;
@@ -158,13 +166,13 @@ section h2 {
     border-bottom: 1px solid #E5EAEE;
 }
 
-/* 13. Highlight Business Plan */
+/* 11. Highlight Business plan */
 .popular-card {
     border: 2px solid var(--secondary-color);
     background-color: #F0FAF8;
 }
 
-/* 14. Most Popular Badge */
+/* 12. Most Popular badge */
 .popular-badge {
     position: absolute;
     top: -15px;
@@ -177,7 +185,7 @@ section h2 {
     font-weight: bold;
 }
 
-/* 15. Button class */
+/* 13. Buttons */
 .btn,
 .choose-btn {
     display: inline-block;
@@ -195,7 +203,7 @@ section h2 {
     background-color: var(--primary-color);
 }
 
-/* 16. Contact section */
+/* 14. Contact section */
 #contact {
     background-color: var(--white-color);
     padding: 20px;
@@ -203,7 +211,7 @@ section h2 {
     border-radius: 10px;
 }
 
-/* 17. Footer */
+/* 15. Footer */
 footer {
     background-color: var(--primary-color);
     color: var(--white-color);
@@ -211,55 +219,19 @@ footer {
     padding: 15px;
 }
 
-/* 18. Mobile-friendly layout */
-@media (max-width: 768px) {
-    .pricing {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
-
-    .navbar {
-        flex-direction: column;
-        gap: 10px;
-    }
-
-    .navbar nav {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 10px;
-    }
-}
-
-@media (max-width: 600px) {
-    main {
-        padding: 15px;
-    }
-
-    header {
-        padding: 20px 10px;
-    }
-
-    nav a {
-        padding: 5px;
-    }
-
-    .hero {
-        flex-direction: column;
-        text-align: center;
-    }
-}
-
-/* 19. Hero section */
+/* 16. Hero section - mobile first */
 .hero {
     display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 30px;
-    padding: 50px 20px;
+    gap: 25px;
+    padding: 30px 20px;
 }
 
 .hero-content,
 .hero-image {
-    flex: 1;
+    width: 100%;
+    min-width: 0;
 }
 
 .hero-content h2 {
@@ -272,7 +244,7 @@ footer {
     margin-bottom: 25px;
 }
 
-/* 20. Illustration */
+/* 17. Hero illustration */
 .hero-image {
     display: flex;
     justify-content: center;
@@ -289,4 +261,62 @@ footer {
 
 .illustration span {
     font-size: 75px;
+}
+
+/* 18. Small phone adjustments */
+@media (max-width: 480px) {
+    main {
+        padding: 15px;
+    }
+
+    header {
+        padding: 20px 10px;
+    }
+
+    .navbar {
+        justify-content: center;
+        padding: 12px 10px;
+    }
+
+    .navbar nav {
+        gap: 8px;
+    }
+
+    nav a {
+        padding: 5px;
+    }
+
+    .hero {
+        padding: 20px 10px;
+        text-align: center;
+    }
+
+    .hero-content h2 {
+        font-size: 28px;
+    }
+
+    .illustration {
+        padding: 30px 15px;
+    }
+}
+
+/* 19. Tablet and desktop: 768px and above */
+@media (min-width: 768px) {
+
+    /* Three pricing columns */
+    .pricing {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Hero side by side */
+    .hero {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .hero-content,
+    .hero-image {
+        flex: 1;
+        width: 50%;
+    }
 }
