@@ -125,8 +125,7 @@
                     <label for="servers">Number of Servers</label>
                     <input type="number" id="servers" placeholder="e.g. 3" min="1">
                 </div>
-                <button class="btn" onclick="calculateCost()">Calculate</button>
-            </div>
+<button class="btn" id="calculateButton">Calculate</button>            </div>
 
             <div class="calc-result" id="calcResult" style="display:none;">
                 <table class="result-table">
@@ -159,50 +158,8 @@
     <footer>
         <p>&copy; 2026 WSPL Hosting. All Rights Reserved.</p>
     </footer>
-
-    <script>
-        function calculateCost() {
-            // --- Read raw values from inputs (always strings from DOM) ---
-            const rawPrice   = document.getElementById('planPrice').value;
-            const rawMonths  = document.getElementById('months').value;
-            const rawServers = document.getElementById('servers').value;
-
-            // Log typeof BEFORE conversion
-            console.log('--- Before conversion ---');
-            console.log('typeof rawPrice  :', typeof rawPrice,   ' | value:', rawPrice);
-            console.log('typeof rawMonths :', typeof rawMonths,  ' | value:', rawMonths);
-            console.log('typeof rawServers:', typeof rawServers, ' | value:', rawServers);
-
-            // --- Convert to numbers ---
-            const price   = Number(rawPrice);
-            const months  = Number(rawMonths);
-            const servers = Number(rawServers);
-
-            // Log typeof AFTER conversion
-            console.log('--- After conversion ---');
-            console.log('typeof price  :', typeof price,   ' | value:', price);
-            console.log('typeof months :', typeof months,  ' | value:', months);
-            console.log('typeof servers:', typeof servers, ' | value:', servers);
-            console.log('Note: inputs were "string" before Number() — now they are "number"');
-
-            // --- Validate ---
-            if (!price || !months || !servers || price <= 0 || months <= 0 || servers <= 0) {
-                alert('Please enter valid positive values for all fields.');
-                return;
-            }
-
-            // --- Calculate ---
-            const subtotal   = price * months * servers;
-            const gst        = subtotal * 0.18;
-            const grandTotal = subtotal + gst;
-
-            // --- Display results ---
-            document.getElementById('subtotal').textContent   = '₹' + subtotal.toFixed(2);
-            document.getElementById('gst').textContent        = '₹' + gst.toFixed(2);
-            document.getElementById('grandTotal').textContent = '₹' + grandTotal.toFixed(2);
-            document.getElementById('calcResult').style.display = 'block';
-        }
-    </script>
+   
+         <script src="./script.js"></script>
 
 </body>
 </html>
