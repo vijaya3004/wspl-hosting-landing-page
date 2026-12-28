@@ -1,0 +1,131 @@
+
+/* 1. Brand colours */
+:root {
+    --primary-color: #123B5D;
+    --secondary-color: #008F83;
+    --neutral-color: #F4F7FA;
+    --text-color: #263238;
+    --white-color: #FFFFFF;
+}
+
+/* 2. Body font and background */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--neutral-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* 3. Header */
+header {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--white-color);
+    margin-top: 0;
+}
+
+/* 4. Navigation links */
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: var(--white-color);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+}
+
+nav a:hover {
+    color: #B8F2E6;
+    text-decoration: underline;
+}
+
+/* 5. Main content */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* 6. Section headings */
+section h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--primary-color);
+    font-size: 28px;
+    border-bottom: 3px solid var(--secondary-color);
+    padding-bottom: 8px;
+}
+
+/* 7. Pricing plan sections */
+#pricing > div {
+    background-color: var(--white-color);
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    border-left: 5px solid var(--secondary-color);
+}
+
+/* 8. Pricing headings */
+#pricing h3 {
+    color: var(--primary-color);
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+#pricing h4 {
+    color: var(--secondary-color);
+}
+
+/* 9. Button class */
+.btn {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: var(--primary-color);
+}
+
+/* 10. Contact section */
+#contact {
+    background-color: var(--white-color);
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+/* 11. Footer */
+footer {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 15px;
+}
+
+/* 12. Mobile-friendly layout */
+@media (max-width: 600px) {
+    main {
+        padding: 15px;
+    }
+
+    header {
+        padding: 20px 10px;
+    }
+
+    nav a {
+        padding: 5px;
+    }
+}
