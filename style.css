@@ -403,3 +403,80 @@ footer {
     border-top: 2px solid var(--secondary-color);
     border-bottom: none;
 }
+
+/* Day 9 - Monthly / Yearly Billing Toggle */
+
+.billing-toggle {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 25px 0 35px;
+}
+
+.billing-option {
+    padding: 12px 28px;
+    border: 2px solid var(--secondary-color);
+    border-radius: 6px;
+    background-color: white;
+    color: var(--primary-color);
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.billing-option.active {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+/* Promo Code Section */
+
+.promo-section {
+    max-width: 500px;
+    margin: 40px auto 10px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+.promo-section h3 {
+    color: var(--primary-color);
+}
+
+.promo-section select,
+.promo-section input {
+    padding: 12px;
+    margin: 10px 5px;
+    border: 1px solid #cdd5e0;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.promo-input-group {
+    margin-top: 10px;
+}
+
+.promo-section button {
+    cursor: pointer;
+    border: none;
+}
+
+#promoMessage {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+@media (max-width: 480px) {
+    .promo-input-group {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .promo-section input,
+    .promo-section select {
+        width: 100%;
+        margin: 8px 0;
+    }
+}

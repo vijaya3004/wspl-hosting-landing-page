@@ -59,53 +59,119 @@
 
         <!-- Pricing Section -->
         
+
+<!-- Pricing Section -->
 <section class="pricing-section" id="pricing">
+
     <h2>Choose Your Hosting Plan</h2>
+
     <p class="pricing-subtitle">
         Find the perfect hosting plan for your website.
     </p>
 
+    <!-- Monthly / Yearly Toggle -->
+    <div class="billing-toggle">
+        <button type="button" id="monthlyBtn" class="billing-option active">
+            Monthly
+        </button>
+
+        <button type="button" id="yearlyBtn" class="billing-option">
+            Yearly
+        </button>
+    </div>
+
+    <!-- Pricing Cards -->
     <div class="pricing">
 
         <!-- Starter Plan -->
-        <div class="pricing-card">
+        <div class="pricing-card" data-plan="starter">
             <h3>Starter</h3>
-            <h2>₹499<span>/month</span></h2>
+
+            <h2>
+                <span class="plan-price">₹499</span>
+                <span class="billing-period">/month</span>
+            </h2>
+
             <ul>
                 <li>10 GB Storage</li>
                 <li>100 GB Bandwidth</li>
                 <li>1 Website</li>
             </ul>
+
             <a href="#contact" class="choose-btn">Choose Plan</a>
         </div>
 
         <!-- Business Plan -->
-        <div class="pricing-card popular-card">
+        <div class="pricing-card popular-card" data-plan="business">
             <span class="popular-badge">Most Popular</span>
+
             <h3>Business</h3>
-            <h2>₹999<span>/month</span></h2>
+
+            <h2>
+                <span class="plan-price">₹999</span>
+                <span class="billing-period">/month</span>
+            </h2>
+
             <ul>
                 <li>50 GB Storage</li>
                 <li>500 GB Bandwidth</li>
                 <li>5 Websites</li>
             </ul>
+
             <a href="#contact" class="choose-btn">Choose Plan</a>
         </div>
 
         <!-- Pro Plan -->
-        <div class="pricing-card">
+        <div class="pricing-card" data-plan="pro">
             <h3>Pro</h3>
-            <h2>₹1,999<span>/month</span></h2>
+
+            <h2>
+                <span class="plan-price">₹1,999</span>
+                <span class="billing-period">/month</span>
+            </h2>
+
             <ul>
                 <li>100 GB Storage</li>
                 <li>Unlimited Bandwidth</li>
                 <li>Unlimited Websites</li>
             </ul>
+
             <a href="#contact" class="choose-btn">Choose Plan</a>
         </div>
 
     </div>
+
+    <!-- Promo Code Section -->
+    <div class="promo-section">
+
+        <h3>Have a Promo Code?</h3>
+
+        <label for="promoPlan">Choose your plan:</label>
+
+        <select id="promoPlan">
+            <option value="starter">Starter</option>
+            <option value="business">Business</option>
+            <option value="pro">Pro</option>
+        </select>
+
+        <div class="promo-input-group">
+            <input
+                type="text"
+                id="promoCode"
+                placeholder="Enter promo code"
+            >
+
+            <button type="button" id="applyPromo" class="btn">
+                Apply
+            </button>
+        </div>
+
+        <p id="promoMessage" aria-live="polite"></p>
+
+    </div>
+
 </section>
+
 
 
         <!-- Cost Calculator Section -->
