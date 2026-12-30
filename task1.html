@@ -1,165 +1,351 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WSPL Hosting</title>
-    <link rel="stylesheet" href="style.css">
+
+    <!-- Tailwind Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body>
+<body class="bg-slate-50 text-slate-800 font-sans">
 
-    <!-- Header -->
-  <header class="navbar">
-    <h1>WSPL Hosting</h1>
+    <!-- Header and Navigation -->
+    <header class="sticky top-0 z-50 bg-[#123B5D] text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <h1 class="text-2xl font-bold">WSPL Hosting</h1>
 
-    <nav>
-        <a href="#features">Features</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#calculator">Calculator</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
-
-    <!-- Features Section -->
-    <main>
-        <section class="hero">
-    <div class="hero-content">
-        <h2>Reliable Web Hosting for Your Business</h2>
-
-        <p>
-            Get fast, secure and affordable hosting
-            for your website with WSPL Hosting.
-        </p>
-
-        <a href="#pricing" class="btn">View Plans</a>
-    </div>
-
-    <div class="hero-image">
-        <div class="illustration">
-            <span>☁️</span>
-            <h3>Fast & Secure Hosting</h3>
-            <p>Your website, always online!</p>
+            <nav class="flex flex-wrap justify-center gap-5">
+                <a href="#features" class="hover:text-teal-300 hover:underline">Features</a>
+                <a href="#pricing" class="hover:text-teal-300 hover:underline">Pricing</a>
+                <a href="#calculator" class="hover:text-teal-300 hover:underline">Calculator</a>
+                <a href="#contact" class="hover:text-teal-300 hover:underline">Contact</a>
+            </nav>
         </div>
-    </div>
-</section>
+    </header>
 
-        <section id="features">
-            <h2>Our Features</h2>
+    <main class="max-w-7xl mx-auto px-5 py-8">
 
-            <ul>
-                <li>SSD Storage - Fast and reliable storage.</li>
-                <li>Free SSL - Secure your website.</li>
-                <li>Daily Backups - Keep your data safe.</li>
-                <li>24x7 Support - Customer support anytime.</li>
-            </ul>
+        <!-- Hero Section -->
+        <section class="grid grid-cols-1 md:grid-cols-2 items-center gap-10 py-12">
+            <div>
+                <h2 class="text-4xl font-bold text-[#123B5D] mb-5">
+                    Reliable Web Hosting for Your Business
+                </h2>
+
+                <p class="text-lg text-slate-600 mb-7">
+                    Get fast, secure and affordable hosting
+                    for your website with WSPL Hosting.
+                </p>
+
+                <a href="#pricing"
+                   class="inline-block bg-teal-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#123B5D] transition">
+                    View Plans
+                </a>
+            </div>
+
+            <div class="bg-teal-50 p-10 rounded-2xl shadow-lg text-center">
+                <div class="text-7xl mb-4">☁️</div>
+                <h3 class="text-2xl font-bold text-[#123B5D]">
+                    Fast & Secure Hosting
+                </h3>
+                <p class="text-slate-600 mt-3">
+                    Your website, always online!
+                </p>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="py-12">
+            <h2 class="text-3xl font-bold text-center text-[#123B5D] mb-8">
+                Our Features
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition">
+                    <div class="text-3xl mb-3">💾</div>
+                    <h3 class="text-xl font-bold text-[#123B5D] mb-2">SSD Storage</h3>
+                    <p class="text-slate-600">Fast and reliable storage.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition">
+                    <div class="text-3xl mb-3">🔒</div>
+                    <h3 class="text-xl font-bold text-[#123B5D] mb-2">Free SSL</h3>
+                    <p class="text-slate-600">Secure your website.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition">
+                    <div class="text-3xl mb-3">💿</div>
+                    <h3 class="text-xl font-bold text-[#123B5D] mb-2">Daily Backups</h3>
+                    <p class="text-slate-600">Keep your data safe.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition">
+                    <div class="text-3xl mb-3">🎧</div>
+                    <h3 class="text-xl font-bold text-[#123B5D] mb-2">24x7 Support</h3>
+                    <p class="text-slate-600">Customer support anytime.</p>
+                </div>
+
+            </div>
         </section>
 
         <!-- Pricing Section -->
-        
-<section class="pricing-section" id="pricing">
-    <h2>Choose Your Hosting Plan</h2>
-    <p class="pricing-subtitle">
-        Find the perfect hosting plan for your website.
-    </p>
+        <section id="pricing" class="py-12">
+            <h2 class="text-3xl font-bold text-center text-[#123B5D] mb-3">
+                Choose Your Hosting Plan
+            </h2>
 
-    <div class="pricing">
+            <p class="text-center text-slate-600 mb-8">
+                Find the perfect hosting plan for your website.
+            </p>
 
-        <!-- Starter Plan -->
-        <div class="pricing-card">
-            <h3>Starter</h3>
-            <h2>₹499<span>/month</span></h2>
-            <ul>
-                <li>10 GB Storage</li>
-                <li>100 GB Bandwidth</li>
-                <li>1 Website</li>
-            </ul>
-            <a href="#contact" class="choose-btn">Choose Plan</a>
-        </div>
+            <!-- Monthly / Yearly Toggle -->
+            <div class="flex justify-center gap-3 mb-10">
+                <button type="button" id="monthlyBtn"
+                    class="billing-option bg-teal-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#123B5D] transition">
+                    Monthly
+                </button>
 
-        <!-- Business Plan -->
-        <div class="pricing-card popular-card">
-            <span class="popular-badge">Most Popular</span>
-            <h3>Business</h3>
-            <h2>₹999<span>/month</span></h2>
-            <ul>
-                <li>50 GB Storage</li>
-                <li>500 GB Bandwidth</li>
-                <li>5 Websites</li>
-            </ul>
-            <a href="#contact" class="choose-btn">Choose Plan</a>
-        </div>
+                <button type="button" id="yearlyBtn"
+                    class="billing-option bg-white text-teal-700 border border-teal-600 px-6 py-3 rounded-lg font-semibold hover:bg-teal-50 transition">
+                    Yearly
+                </button>
+            </div>
 
-        <!-- Pro Plan -->
-        <div class="pricing-card">
-            <h3>Pro</h3>
-            <h2>₹1,999<span>/month</span></h2>
-            <ul>
-                <li>100 GB Storage</li>
-                <li>Unlimited Bandwidth</li>
-                <li>Unlimited Websites</li>
-            </ul>
-            <a href="#contact" class="choose-btn">Choose Plan</a>
-        </div>
+            <!-- Pricing Cards -->
+            <div class="pricing grid grid-cols-1 md:grid-cols-3 gap-7">
 
-    </div>
-</section>
+                <!-- Starter -->
+                <div class="pricing-card bg-white p-8 rounded-xl shadow-lg border-t-4 border-teal-600 text-center"
+                     data-plan="starter">
 
+                    <h3 class="text-2xl font-bold text-[#123B5D]">Starter</h3>
 
-        <!-- Cost Calculator Section -->
-        <section id="calculator">
-            <h2>Cost Calculator</h2>
+                    <h2 class="text-3xl font-bold text-teal-600 my-5">
+                        <span class="plan-price">₹499</span>
+                        <span class="billing-period text-sm text-slate-600">/month</span>
+                    </h2>
 
-            <div class="calc-form">
-                <div class="calc-field">
-                    <label for="planPrice">Plan Price (₹)</label>
-                    <input type="number" id="planPrice" placeholder="e.g. 499" min="0">
+                    <ul class="space-y-3 my-7">
+                        <li class="border-b pb-2">10 GB Storage</li>
+                        <li class="border-b pb-2">100 GB Bandwidth</li>
+                        <li class="border-b pb-2">1 Website</li>
+                    </ul>
+
+                    <a href="#contact"
+                       class="choose-btn inline-block bg-teal-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#123B5D] transition">
+                        Choose Plan
+                    </a>
                 </div>
-                <div class="calc-field">
-                    <label for="months">Number of Months</label>
-                    <input type="number" id="months" placeholder="e.g. 12" min="1">
-                </div>
-                <div class="calc-field">
-                    <label for="servers">Number of Servers</label>
-                    <input type="number" id="servers" placeholder="e.g. 3" min="1">
-                </div>
-<button class="btn" id="calculateButton">Calculate</button>            </div>
 
-            <div class="calc-result" id="calcResult" style="display:none;">
-                <table class="result-table">
+                <!-- Business -->
+                <div class="pricing-card popular-card relative bg-teal-50 p-8 rounded-xl shadow-lg border-2 border-teal-600 text-center"
+                     data-plan="business">
+
+                    <span class="popular-badge inline-block bg-teal-600 text-white text-xs font-bold px-4 py-2 rounded-full mb-3">
+                        Most Popular
+                    </span>
+
+                    <h3 class="text-2xl font-bold text-[#123B5D]">Business</h3>
+
+                    <h2 class="text-3xl font-bold text-teal-600 my-5">
+                        <span class="plan-price">₹999</span>
+                        <span class="billing-period text-sm text-slate-600">/month</span>
+                    </h2>
+
+                    <ul class="space-y-3 my-7">
+                        <li class="border-b pb-2">50 GB Storage</li>
+                        <li class="border-b pb-2">500 GB Bandwidth</li>
+                        <li class="border-b pb-2">5 Websites</li>
+                    </ul>
+
+                    <a href="#contact"
+                       class="choose-btn inline-block bg-teal-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#123B5D] transition">
+                        Choose Plan
+                    </a>
+                </div>
+
+                <!-- Pro -->
+                <div class="pricing-card bg-white p-8 rounded-xl shadow-lg border-t-4 border-teal-600 text-center"
+                     data-plan="pro">
+
+                    <h3 class="text-2xl font-bold text-[#123B5D]">Pro</h3>
+
+                    <h2 class="text-3xl font-bold text-teal-600 my-5">
+                        <span class="plan-price">₹1,999</span>
+                        <span class="billing-period text-sm text-slate-600">/month</span>
+                    </h2>
+
+                    <ul class="space-y-3 my-7">
+                        <li class="border-b pb-2">100 GB Storage</li>
+                        <li class="border-b pb-2">Unlimited Bandwidth</li>
+                        <li class="border-b pb-2">Unlimited Websites</li>
+                    </ul>
+
+                    <a href="#contact"
+                       class="choose-btn inline-block bg-teal-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#123B5D] transition">
+                        Choose Plan
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Promo Code -->
+            <div class="promo-section max-w-xl mx-auto mt-12 bg-white p-7 rounded-xl shadow-lg text-center">
+                <h3 class="text-xl font-bold text-[#123B5D] mb-4">Have a Promo Code?</h3>
+
+                <label for="promoPlan" class="block mb-2 font-semibold">Choose your plan:</label>
+
+                <select id="promoPlan" class="w-full border border-slate-300 p-3 rounded-lg mb-4">
+                    <option value="starter">Starter</option>
+                    <option value="business">Business</option>
+                    <option value="pro">Pro</option>
+                </select>
+
+                <div class="promo-input-group flex flex-col sm:flex-row gap-3">
+                    <input type="text" id="promoCode"
+                        placeholder="Enter promo code"
+                        class="flex-1 min-w-0 border border-slate-300 p-3 rounded-lg">
+
+                    <button type="button" id="applyPromo"
+                        class="bg-teal-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#123B5D] transition">
+                        Apply
+                    </button>
+                </div>
+
+                <p id="promoMessage" aria-live="polite" class="mt-4 font-semibold"></p>
+            </div>
+        </section>
+
+        <!-- Cost Calculator -->
+        <section id="calculator" class="max-w-2xl mx-auto my-12 bg-white p-8 rounded-xl shadow-lg">
+            <h2 class="text-3xl font-bold text-center text-[#123B5D] mb-7">
+                Cost Calculator
+            </h2>
+
+            <div class="calc-form flex flex-col gap-5">
+
+                <div class="calc-field flex flex-col gap-2">
+                    <label for="planPrice" class="font-semibold">Plan Price (₹)</label>
+                    <input type="number" id="planPrice" placeholder="e.g. 499" min="0"
+                        class="w-full border border-slate-300 p-3 rounded-lg focus:ring-2 focus:ring-teal-500">
+                </div>
+
+                <div class="calc-field flex flex-col gap-2">
+                    <label for="months" class="font-semibold">Number of Months</label>
+                    <input type="number" id="months" placeholder="e.g. 12" min="1"
+                        class="w-full border border-slate-300 p-3 rounded-lg focus:ring-2 focus:ring-teal-500">
+                </div>
+
+                <div class="calc-field flex flex-col gap-2">
+                    <label for="servers" class="font-semibold">Number of Servers</label>
+                    <input type="number" id="servers" placeholder="e.g. 3" min="1"
+                        class="w-full border border-slate-300 p-3 rounded-lg focus:ring-2 focus:ring-teal-500">
+                </div>
+
+                <button type="button" id="calculateButton"
+                    class="bg-teal-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#123B5D] transition">
+                    Calculate
+                </button>
+            </div>
+
+            <div class="calc-result mt-7" id="calcResult" style="display:none;">
+                <table class="result-table w-full border-collapse">
                     <tr>
-                        <td>Subtotal</td>
-                        <td id="subtotal"></td>
+                        <td class="p-3 border-b">Subtotal</td>
+                        <td id="subtotal" class="p-3 border-b text-right font-bold"></td>
                     </tr>
                     <tr>
-                        <td>GST (18%)</td>
-                        <td id="gst"></td>
+                        <td class="p-3 border-b">GST (18%)</td>
+                        <td id="gst" class="p-3 border-b text-right font-bold"></td>
                     </tr>
-                    <tr class="grand-total-row">
-                        <td>Grand Total</td>
-                        <td id="grandTotal"></td>
+                    <tr class="grand-total-row font-bold text-teal-700">
+                        <td class="p-3 border-t-2">Grand Total</td>
+                        <td id="grandTotal" class="p-3 border-t-2 text-right"></td>
                     </tr>
                 </table>
             </div>
         </section>
 
-        <!-- Contact Section -->
-        <section id="contact">
-            <h2>Contact Us</h2>
-            <p>Email: support@wsplhosting.com</p>
-            <p>We are available 24x7 to help you.</p>
+        <!-- Contact Sales -->
+        <section id="contact" class="max-w-2xl mx-auto my-12 bg-white p-8 rounded-xl shadow-lg">
+            <h2 class="text-3xl font-bold text-[#123B5D] mb-3">Contact Sales</h2>
+
+            <p class="text-slate-600 mb-7">
+                Tell us about your hosting requirements. Our team will contact you.
+            </p>
+
+            <form id="contactForm" novalidate class="space-y-5">
+
+                <div class="contact-field">
+                    <label for="name" class="block font-semibold mb-2">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name"
+                        class="w-full border border-slate-300 p-3 rounded-lg">
+                    <span class="error block text-red-600 text-sm mt-1" id="name-error"></span>
+                </div>
+
+                <div class="contact-field">
+                    <label for="company" class="block font-semibold mb-2">Company Name</label>
+                    <input type="text" id="company" name="company" placeholder="Enter company name"
+                        class="w-full border border-slate-300 p-3 rounded-lg">
+                    <span class="error block text-red-600 text-sm mt-1" id="company-error"></span>
+                </div>
+
+                <div class="contact-field">
+                    <label for="email" class="block font-semibold mb-2">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email"
+                        class="w-full border border-slate-300 p-3 rounded-lg">
+                    <span class="error block text-red-600 text-sm mt-1" id="email-error"></span>
+                </div>
+
+                <div class="contact-field">
+                    <label for="phone" class="block font-semibold mb-2">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" maxlength="10"
+                        placeholder="10-digit phone number"
+                        class="w-full border border-slate-300 p-3 rounded-lg">
+                    <span class="error block text-red-600 text-sm mt-1" id="phone-error"></span>
+                </div>
+
+                <div class="contact-field">
+                    <label for="plan" class="block font-semibold mb-2">Plan of Interest</label>
+                    <select id="plan" name="plan"
+                        class="w-full border border-slate-300 p-3 rounded-lg">
+                        <option value="">Select your plan</option>
+                        <option value="Starter">Starter</option>
+                        <option value="Business">Business</option>
+                        <option value="Pro">Pro</option>
+                    </select>
+                    <span class="error block text-red-600 text-sm mt-1" id="plan-error"></span>
+                </div>
+
+                <div class="contact-field">
+                    <label for="message" class="block font-semibold mb-2">Message</label>
+                    <textarea id="message" name="message" rows="5"
+                        placeholder="Tell us about your requirements"
+                        class="w-full border border-slate-300 p-3 rounded-lg"></textarea>
+                    <span class="error block text-red-600 text-sm mt-1" id="message-error"></span>
+                </div>
+
+                <button type="submit"
+                    class="bg-teal-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#123B5D] transition">
+                    Submit Enquiry
+                </button>
+
+                <p id="status" aria-live="polite" class="text-green-700 font-semibold"></p>
+
+            </form>
         </section>
 
     </main>
 
     <!-- Footer -->
-    <footer>
+    <footer class="bg-[#123B5D] text-white text-center p-5">
         <p>&copy; 2026 WSPL Hosting. All Rights Reserved.</p>
     </footer>
-   
-         <script src="./script.js"></script>
 
+    <script src="./script.js"></script>
 </body>
 </html>
