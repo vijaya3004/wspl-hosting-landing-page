@@ -215,3 +215,120 @@ applyPromo.addEventListener("click", function () {
 
 // Set initial pricing
 updatePricing();
+
+/* =================================
+   DAY 10 - CONTACT SALES FORM
+================================= */
+
+const contactForm = document.querySelector("#contactForm");
+
+const contactFields = [
+    "name",
+    "company",
+    "email",
+    "phone",
+    "plan",
+    "message"
+];
+
+// Validate individual fields
+function validateContactField(field) {
+
+    const input = document.querySelector("#" + field);
+    const error = document.querySelector("#" + field + "-error");
+
+    const value = input.value.trim();
+
+    let errorMessage = "";
+
+    // Check empty fields
+    if (value === "") {
+
+        errorMessage = "This field is required.";
+
+    }
+
+    // Validate email
+    else if (field === "email") {
+
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!emailPattern.test(value)) {
+            errorMessage = "Please enter a valid email address.";
+        }
+
+    }
+
+    // Validate 10-digit phone number
+    else if (field === "phone") {
+
+        if (!/^[0-9]{10}$/.test(value)) {
+            errorMessage = "Phone number must contain exactly 10 digits.";
+        }
+
+    }
+
+    // Display error
+    error.textContent = errorMessage;
+
+    // Highlight invalid field
+    input.classList.toggle("invalid", errorMessage !== "");
+
+    return errorMessage === "";
+}
+
+
+// Validate fields while the user types
+contactFields.forEach(function (field) {
+
+    const input = document.querySelector("#" + field);
+
+    input.addEventListener("input", function () {
+
+        validateContactField(field);
+
+    });
+
+    input.addEventListener("change", function () {
+
+        validateContactField(field);
+
+    });
+
+});
+
+
+// Handle form submission
+contactForm.addEventListener("submit", function (event) {
+
+    event.preventDefault();
+
+    let isValid = true;
+
+    // Check all six fields
+    contactFields.forEach(function (field) {
+
+        const valid = validateContactField(field);
+
+        if (!valid) {
+            isValid = false;
+        }
+
+    });
+
+    const status = document.querySelector("#status");
+
+    if (isValid) {
+
+        status.textContent =
+            "Thank you! Your enquiry has been submitted successfully.";
+
+        status.style.color = "green";
+
+    } else {
+
+        status.textContent = "";
+
+    }
+
+});

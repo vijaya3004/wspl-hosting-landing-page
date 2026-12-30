@@ -480,3 +480,77 @@ footer {
         margin: 8px 0;
     }
 }
+/* Day 10 - Contact Sales Form */
+
+#contact {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: var(--white-color);
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+#contact > p {
+    margin-bottom: 20px;
+}
+
+.contact-field {
+    margin-bottom: 18px;
+}
+
+.contact-field label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.contact-field input,
+.contact-field select,
+.contact-field textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #cdd5e0;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contact-field textarea {
+    resize: vertical;
+}
+
+.contact-field input:focus,
+.contact-field select:focus,
+.contact-field textarea:focus {
+    outline: none;
+    border-color: var(--secondary-color);
+}
+
+/* Invalid field highlighting */
+.contact-field .invalid {
+    border: 2px solid #dc2626;
+    background-color: #fff5f5;
+}
+
+/* Error messages */
+.contact-field .error {
+    display: block;
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+#contactForm button {
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#contact #status {
+    color: #008000;
+    font-weight: bold;
+    margin-top: 15px;
+}
